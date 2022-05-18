@@ -4,7 +4,6 @@ import { Box, styled, Typography } from '@mui/material';
 import { emptyprofilePicture } from '../../constants/data';
 
 const Component = styled(Box)`
-    background-color: #FFFFFF;
     display: flex;
     padding: 17px 4px 17px 16px;
 `
@@ -33,8 +32,8 @@ const PostHeader = () => {
         <Component>
             <ProfilePicture src={emptyprofilePicture} alt="profile picture" />
             <Wrapper>
-                <Name>Name</Name>
-                <Location>Location</Location>
+                <Name>username</Name>
+                <Location>location</Location>
             </Wrapper>
         </Component>
     )
